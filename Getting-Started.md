@@ -1,4 +1,3 @@
-#IRIN LANG
 Chatter bot is a program that performs interactive dialogue with users. Nowadays, we develop chatter bot by using AIML. AIML use syntax like XML by using opening tag and closing tag that make code be harder to read and so long.
 
 ``` xml
