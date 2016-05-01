@@ -21,3 +21,5 @@ i'm bored.
     No
       OK let's play with me
 ```
+
+After you type I'm bored. when you type yes or no will give difference answer from intepreter
